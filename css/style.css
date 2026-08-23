@@ -1,0 +1,229 @@
+﻿/* =========================================================
+   Introduction to CSS3 - Final Project: Create Your Site!
+   University of Michigan (Coursera)
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   Requirement 3: Skip to Main Content Link
+   Positioned off-screen and only visible on :focus
+   --------------------------------------------------------- */
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 10px;
+  background-color: #0b3c5d;
+  color: #ffffff;
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 4px;
+  z-index: 1000;
+  transition: top 0.2s ease-in-out;
+}
+
+.skip-link:focus {
+  top: 10px;
+  outline: 3px solid #ffcc00;
+}
+
+/* ---------------------------------------------------------
+   General Base Styling
+   --------------------------------------------------------- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #d0e1fd;
+  padding: 25px 15px;
+  text-align: center;
+  border-bottom: 2px solid #b3cde0;
+}
+
+header img {
+  width: 120px;
+  height: auto;
+  vertical-align: middle;
+}
+
+h1 {
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #0b3c5d;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+h2 {
+  color: #0b3c5d;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ---------------------------------------------------------
+   Requirement 4 & 7: Accessible Navigation Bar (Uses Flexbox & >= 3 CSS properties)
+   --------------------------------------------------------- */
+nav {
+  display: inline-block;
+  width: 85%;
+  background-color: #b3cde0;
+  border-radius: 8px;
+  padding: 12px 10px;
+  margin: 10px auto;
+  vertical-align: middle;
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin: 0 10px;
+}
+
+nav a {
+  display: inline-block;
+  color: #0b3c5d;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* ---------------------------------------------------------
+   Requirement 8: Pseudo-class :hover on navigation & images
+   --------------------------------------------------------- */
+nav a:hover, nav a:focus {
+  background-color: #0b3c5d;
+  color: #ffffff;
+  outline: none;
+}
+
+/* ---------------------------------------------------------
+   Main Content & Text
+   --------------------------------------------------------- */
+main {
+  background-color: #ffffff;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #333333;
+}
+
+main a {
+  color: #0b3c5d;
+  font-weight: 600;
+}
+
+main a:hover {
+  text-decoration: underline;
+}
+
+/* ---------------------------------------------------------
+   Requirement 5: Box Model for Images (Border, Padding, Border-Radius)
+   --------------------------------------------------------- */
+img {
+  border: 4px solid #0b3c5d;
+  padding: 6px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------------------------------------------------------
+   Requirement 6: Grid Layout (Two or more columns, gap, align)
+   --------------------------------------------------------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.grid img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------
+   Requirement 7: Flexbox Layout for Images
+   --------------------------------------------------------- */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 25px;
+  padding: 10px;
+}
+
+.flex img {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------
+   Requirement 9: :nth-child() Pseudo-class
+   Applies different border-radius & border colors
+   --------------------------------------------------------- */
+.grid img:nth-child(even),
+.flex img:nth-child(even) {
+  border-radius: 30px 10px 30px 10px;
+  border-color: #2b580c;
+}
+
+.grid img:nth-child(odd),
+.flex img:nth-child(odd) {
+  border-radius: 10px 30px 10px 30px;
+  border-color: #0b3c5d;
+}
+
+/* ---------------------------------------------------------
+   Footer Styling
+   --------------------------------------------------------- */
+footer {
+  background-color: #d0e1fd;
+  padding: 20px;
+  text-align: center;
+  margin-top: 30px;
+  border-top: 2px solid #b3cde0;
+}
+
+footer p {
+  font-size: 15px;
+  color: #333333;
+  margin: 0;
+}
